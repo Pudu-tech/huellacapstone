@@ -267,6 +267,85 @@ Cada funcionalidad debe relacionar:
 
 El cierre requiere comprobar criterios, permisos, manejo de errores y persistencia cuando corresponda. Los resultados de QA deben identificar fecha, entorno, rol, versión, responsable y evidencia. Las correcciones requieren repetir las pruebas afectadas.
 
+## PRUEBAS UNITARIAS CON VITEST
+
+Se integró Vitest en el frontend para incorporar pruebas unitarias de forma
+gradual. El trabajo se mantiene en la rama Test/Vitest/Felipe, destinada al
+ambiente de pruebas.
+
+### ESTRUCTURA
+
+```text
+frontend/testing/
+├── vitest.config.ts
+├── tsconfig.json
+├── run-tests.mjs
+└── unit/
+    ├── listSort.test.ts
+    ├── asignacionesListado.test.ts
+    └── roles.test.ts
+```
+
+La configuración reutiliza Vite y ejecuta las pruebas en Node, sin requerir
+navegador, credenciales ni conexión con Supabase. Incluye comentarios que
+explican el entorno y su funcionamiento.
+
+### COBERTURA INICIAL
+
+Se implementaron 31 casos de prueba para cinco funciones existentes:
+
+- sortList: ordenación, estabilidad, valores vacíos e inmutabilidad.
+- dateSortValue: conversión de fechas, zonas horarias y entradas inválidas.
+- ordenarPorFecha: orden por fecha y hora sin modificar la lista original.
+- colegiosDisponibles: exclusión de colegios inactivos o eliminados.
+- isRoleCode: reconocimiento de roles válidos y rechazo de códigos incorrectos.
+
+## EJECUCIÓN
+
+Desde la carpeta Desarrollo_HuellApp/frontend:
+
+  npm.cmd test
+    Ejecuta en modo observación y repite las pruebas afectadas al guardar cambios.
+
+  npm.cmd run test:run
+    Ejecuta las pruebas una vez.
+
+  npm.cmd run test:types
+    Verifica los tipos de las pruebas.
+
+  npm.cmd run test:txt
+    Ejecuta las pruebas y exporta un reporte TXT.
+
+Para mostrar el detalle de cada caso en la terminal:
+
+  npm.cmd run test:run -- --reporter=verbose
+
+También se puede ejecutar la exportación desde frontend/testing:
+
+  node run-tests.mjs
+
+### REPORTE DE RESULTADOS
+
+El comando test:txt genera frontend/.vitest/resultados.txt con la fecha,
+estado de ejecución, pruebas aprobadas y fallidas, tiempos y mensajes de error.
+
+El archivo se reemplaza en cada ejecución y está excluido de Git. Si las
+pruebas fallan, el comando conserva un código de salida distinto de cero.
+
+### ALCANCE
+
+Vitest ejecuta los archivos testing/unit/**/*.test.ts. Las pruebas anteriores
+de frontend/tests/*.test.mjs mantienen su entorno basado en node:test y quedan
+fuera de esta primera integración.
+
+Las vulnerabilidades conocidas de las dependencias se consultan por separado:
+
+  npm.cmd audit
+
+### REFERENCIA
+
+Guía oficial de Vitest: https://vitest.dev/guide/
+
 ### Comprobaciones técnicas
 
 Desde `frontend/`:

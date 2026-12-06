@@ -22,7 +22,7 @@ Hay 14 issues cerradas y 35 abiertas. Esta distribución refleja el registro en 
 
 ## Priorización propuesta
 
-Primero se cierran las decisiones que condicionan desarrollo: ticket de salida, reportes mínimos, recordatorios y permisos de seguimiento. Después se integran y verifican los flujos comprometidos. En paralelo se resuelven documentación y evidencias académicas. La prioridad específica de cada issue debe ratificarse con el Product Owner y no se deduce solo de su número.
+Primero se cierran las decisiones que condicionan desarrollo: ticket de salida, reportes mínimos, recordatorios y permisos de seguimiento. Después se integran y verifican los flujos comprometidos. En paralelo se resuelven documentación y evidencias académicas. La prioridad específica de cada issue debe ratificarse con el Ingeniero funcional y no se deduce solo de su número.
 
 ## Regla de actualización
 

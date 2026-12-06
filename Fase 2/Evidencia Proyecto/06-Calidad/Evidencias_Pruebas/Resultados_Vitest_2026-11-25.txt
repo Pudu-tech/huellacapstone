@@ -1,0 +1,46 @@
+HuellApp - Reporte de pruebas unitarias (Vitest)
+Inicio (America/Santiago): 25-11-2026, 9:44:08 p. m.
+Resultado: CORRECTO
+Código de salida: 0
+
+
+ RUN  v5.1.2 C:/Workspace/Huella_app_10_05_26/Desarrollo_HuellApp/frontend
+
+ ✓ testing/unit/roles.test.ts > isRoleCode > reconoce el rol SUPERADMIN 2ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > reconoce el rol DIRECTIVA 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > reconoce el rol COORDINADOR 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > reconoce el rol MONITOR 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "" 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "ADMIN" 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "monitor" 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "Monitor" 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado " MONITOR" 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "MONITOR " 0ms
+ ✓ testing/unit/roles.test.ts > isRoleCode > rechaza el código desconocido o alterado "COORDINADOR_EXTRA" 0ms
+ ✓ testing/unit/asignacionesListado.test.ts > ordenarPorFecha > ordena por fecha y desempata por hora en orden asc 15ms
+ ✓ testing/unit/asignacionesListado.test.ts > ordenarPorFecha > ordena por fecha y desempata por hora en orden desc 0ms
+ ✓ testing/unit/asignacionesListado.test.ts > ordenarPorFecha > conserva empates y admite listas vacías en orden asc 0ms
+ ✓ testing/unit/asignacionesListado.test.ts > ordenarPorFecha > conserva empates y admite listas vacías en orden desc 0ms
+ ✓ testing/unit/asignacionesListado.test.ts > colegiosDisponibles > excluye inactivos y eliminados sin alterar el catálogo histórico 1ms
+ ✓ testing/unit/asignacionesListado.test.ts > colegiosDisponibles > incluye registros sin estado explícito o con fecha de eliminación vacía 0ms
+ ✓ testing/unit/asignacionesListado.test.ts > colegiosDisponibles > admite un catálogo vacío 0ms
+ ✓ testing/unit/listSort.test.ts > sortList > ordena nombres en español respetando tildes, mayúsculas y ñ 2ms
+ ✓ testing/unit/listSort.test.ts > sortList > ordena números y nombres de recursos de forma natural 1ms
+ ✓ testing/unit/listSort.test.ts > sortList > deja valores vacíos al final en orden asc 0ms
+ ✓ testing/unit/listSort.test.ts > sortList > deja valores vacíos al final en orden desc 0ms
+ ✓ testing/unit/listSort.test.ts > sortList > conserva empates, referencias y entrada en orden asc 1ms
+ ✓ testing/unit/listSort.test.ts > sortList > conserva empates, referencias y entrada en orden desc 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > normaliza el instante 1970-01-01T00:00:00Z 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > normaliza el instante 1969-12-31T21:00:00-03:00 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > representa ausencia de fecha (null) como null 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > representa ausencia de fecha (undefined) como null 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > representa ausencia de fecha () como null 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > representa una fecha inválida como NaN 0ms
+ ✓ testing/unit/listSort.test.ts > dateSortValue > permite ordenar instantes y dejar fechas ausentes o inválidas al final 0ms
+
+ Test Files  3 passed (3)
+      Tests  31 passed (31)
+   Start at  21:44:10
+   Duration  463ms (import 52%, transform 21%, tests 17%, worker 11%)
+
+

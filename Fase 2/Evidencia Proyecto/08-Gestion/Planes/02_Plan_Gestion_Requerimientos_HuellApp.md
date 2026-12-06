@@ -12,7 +12,7 @@ Felipe registra cada necesidad con actor, problema y resultado esperado. El equi
 
 ## Priorización
 
-La prioridad considera valor operativo, compromiso de entrega, dependencia y riesgo. Los bloqueos que impiden definir o probar un flujo se atienden antes de agregar funciones complementarias. La prioridad propuesta se ratifica con el Product Owner y Huella.
+La prioridad considera valor operativo, compromiso de entrega, dependencia y riesgo. Los bloqueos que impiden definir o probar un flujo se atienden antes de agregar funciones complementarias. La prioridad propuesta se ratifica con el Ingeniero funcional y Huella.
 
 ## Trazabilidad y validación
 

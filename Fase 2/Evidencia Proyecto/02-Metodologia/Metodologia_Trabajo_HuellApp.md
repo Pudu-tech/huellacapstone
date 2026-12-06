@@ -21,7 +21,7 @@ El proyecto combina necesidades que deben aclararse con Huella, construcción in
 
 ## Funciones metodológicas
 
-Matías actúa como Project Manager, Felipe como Product Owner e Ignacio como Jefe de desarrollo. No se asigna un Scrum Master distinto ni se afirma una aplicación íntegra de Scrum. Los integrantes pueden colaborar en desarrollo, pruebas y documentación según la capacidad disponible.
+Matías actúa como Jefe de proyecto, Felipe como Ingeniero funcional e Ignacio como Líder de Desarrollo. No se asigna un Scrum Master distinto ni se afirma una aplicación íntegra de Scrum. Los integrantes pueden colaborar en desarrollo, pruebas y documentación según la capacidad disponible.
 
 ## Relación con los planes de gestión
 

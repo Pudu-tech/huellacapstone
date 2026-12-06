@@ -14,7 +14,7 @@ Hacer que decisiones y bloqueos lleguen a quien puede resolverlos y queden regis
 | Aclaración de requisito | Felipe, Huella e Ignacio cuando corresponda | Criterio actualizado antes de construir o aceptar. |
 | Cambio de alcance, costo o mes de entrega | Huella y equipo | Solicitud e impacto documentados antes de comprometer. |
 | Demostración y validación | Usuarios designados, Felipe y equipo | Acta con versión, observaciones y decisión. |
-| Incidente o bloqueo relevante | Responsable de resolver y Project Manager | Impacto, siguiente acción y seguimiento. |
+| Incidente o bloqueo relevante | Responsable de resolver y Jefe de proyecto | Impacto, siguiente acción y seguimiento. |
 | Entrega y soporte | Isadora, administrador y equipo | Inventario, conformidad y canal de soporte acordado. |
 
 ## Escalamiento

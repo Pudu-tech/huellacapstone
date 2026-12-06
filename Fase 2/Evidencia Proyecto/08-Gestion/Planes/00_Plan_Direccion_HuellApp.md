@@ -8,9 +8,9 @@ Este plan integra las decisiones que deben mantenerse coherentes durante el proy
 
 | Participante | Rol | Ámbito |
 | --- | --- | --- |
-| Matías Eduardo Morales Inzulza | Project Manager | Coordinar alcance, planificación, documentación y seguimiento de evidencias. |
-| Felipe Ignacio Ferrada Pacheco | Product Owner | Canalizar la comunicación con Huella, aclarar y priorizar necesidades y revisar el valor funcional. |
-| Ignacio Alonso Messina Luna | Jefe de desarrollo | Coordinar decisiones técnicas, desarrollo, integración y corrección de defectos. |
+| Matías Eduardo Morales Inzulza | Jefe de proyecto | Coordinar alcance, planificación, documentación y seguimiento de evidencias. |
+| Felipe Ignacio Ferrada Pacheco | Ingeniero funcional | Canalizar la comunicación con Huella, aclarar y priorizar necesidades y revisar el valor funcional. |
+| Ignacio Alonso Messina Luna | Líder de Desarrollo | Coordinar decisiones técnicas, desarrollo, integración y corrección de defectos. |
 | Isadora Roos Pizarro | Directora Ejecutiva de Fundación Huella | Representar a la fundación en la definición y validación del alcance y la aceptación de la entrega. |
 
 Matías coordina y controla la planificación. Felipe canaliza prioridades y solicitudes del cliente. Ignacio determina alternativas e impactos técnicos con el equipo. Isadora valida institucionalmente alcance y entrega. Ningún integrante comprometerá nuevas funciones, pagos o un cambio al mes de entrega sin el acuerdo correspondiente.

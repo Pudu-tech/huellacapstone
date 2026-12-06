@@ -6,7 +6,7 @@ Borrador 0.1 · Corte 27 de octubre de 2026
 
 R ejecuta; A responde por el resultado; C consultado; I informado. A/R combina funciones en una persona. Ratificar con equipo y Huella.
 
-| Actividad | Matías Project Manager | Felipe Product Owner | Ignacio Jefe de desarrollo | Isadora contraparte Huella |
+| Actividad | Matías Jefe de proyecto | Felipe Ingeniero funcional | Ignacio Líder de Desarrollo | Isadora contraparte Huella |
 | --- | --- | --- | --- | --- |
 | Alcance y criterios con Huella | R | R | C | A |
 | Planificación y seguimiento general | A/R | C | C | I |
